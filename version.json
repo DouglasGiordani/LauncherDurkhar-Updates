@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.25",
-    "notes":  "Intercambio de equipo entre ninjas en la formacion, Simulador de Combos desde el menu con colores del launcher, boton 3x renovado, Optimiz sin auras y con golpes mas ligeros, aviso de Ilusion Ilimitada en espanol.",
+    "version":  "1.4.26",
+    "notes":  "Simulador de Combos con nuevo diseno, icono de Itachi en el menu y sin el NPC Kakashi.",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "135e5fbd57a9a0c4471821d7953fcaf77af8a891a64fbe85ddebb41b6ca408ec"
+    "sha256":  "a16c2ea3270faf8236b1d78d6ece9d0e934d6aa4aa477c76a6c8f41f7f6dde85"
 }
