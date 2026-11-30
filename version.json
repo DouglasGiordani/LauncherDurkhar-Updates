@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.23",
-    "notes":  "Nuevo Panel de Cuentas con datos en vivo, barra renovada, novedades, música de YouTube, modo invierno y clima por aldea.",
+    "version":  "1.4.24",
+    "notes":  "Corregida la letra Z que no se podia escribir en el juego.",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "0791643842d78247def6cfa347bbda8bb20f09aa764fa600fbf9922dfcacaf8d"
+    "sha256":  "f33525c3bf40eff306f963d17d531f892c3a7516c229732fdbc917eb103b5463"
 }
