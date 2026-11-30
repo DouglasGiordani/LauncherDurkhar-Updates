@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.24",
-    "notes":  "Corregida la letra Z que no se podia escribir en el juego.",
+    "version":  "1.4.25",
+    "notes":  "Intercambio de equipo entre ninjas en la formacion, Simulador de Combos desde el menu con colores del launcher, boton 3x renovado, Optimiz sin auras y con golpes mas ligeros, aviso de Ilusion Ilimitada en espanol.",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "f33525c3bf40eff306f963d17d531f892c3a7516c229732fdbc917eb103b5463"
+    "sha256":  "135e5fbd57a9a0c4471821d7953fcaf77af8a891a64fbe85ddebb41b6ca408ec"
 }

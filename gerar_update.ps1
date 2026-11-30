@@ -1,4 +1,4 @@
-param(
+﻿param(
   [Parameter(Mandatory=$true)][string]$Version,
   [string]$Notes = "Actualización del Launcher Durkhar."
 )
@@ -30,6 +30,24 @@ Copy-Item "$src\CustomOverrides\OperatingActivityPlugin.swf" "$tmp\CustomOverrid
 Copy-Item "$src\CustomOverrides\800191.swf" "$tmp\CustomOverrides\800191.swf" -Force
 # Titulo 400012 com arte personalizada
 Copy-Item "$src\CustomOverrides\400012.swf" "$tmp\CustomOverrides\400012.swf" -Force
+# Batalha: botao 3x com as cores do launcher, replays e correcao das dicas
+Copy-Item "$src\CustomOverrides\battleplugin.swf" "$tmp\CustomOverrides\battleplugin.swf" -Force
+# Ilusao Ilimitada: aviso de tentativas esgotadas em espanhol
+Copy-Item "$src\CustomOverrides\InfiniteIdolPlugin.swf" "$tmp\CustomOverrides\InfiniteIdolPlugin.swf" -Force
+# Plugins com os nomes internos padronizados (precisam ir juntos com o painel e o ninjaplugin)
+foreach ($p in @("cardpackageplugin.swf","ninjaaidplugin.swf","tabardplugin.swf","equipmentplugin.swf","guildplugin.swf","homeplugin.swf","ActivityPlugin.swf","pluginactivity.swf")) {
+  Copy-Item "$src\CustomOverrides\$p" "$tmp\CustomOverrides\$p" -Force
+}
+# Optimiz ligado: golpes e transformacoes mais leves (so sao usados com a otimizacao ativada)
+foreach ($p in @("Banzhongyanzhizhan_aoyi2.swf","Banzhongyanzhizhan_beidong.swf","Banzhongyanzhizhan_pugong1.swf","Banzhongyanzhizhan_pugong2.swf",
+  "Banzhongyanzhizhan_shanbi.swf","Banzhongyanzhizhan_zhuida1.swf","Banzhongyanzhizhan_zhuida2.swf",
+  "YuzhibobanZhongyanzhizhan_Haohuomieshi.swf","YuzhibobanZhongyanzhizhan_Haohuomieshi_BUFF.swf",
+  "YuzhibobanZhongyanzhizhan_Wanhtongxielunyan.swf","YuzhibobanZhongyanzhizhan_Wanhtongxielunyan_bao.swf",
+  "YuzhibobanZhongyanzhizhan_Wanhtongxielunyan_shouji.swf","YuzhibobanZhongyanzhizhan_yingfenshen_bao.swf",
+  "Zhujianzhongyanhuashujiejianglin_jin.swf","ZLYmaozhenqianben.swf","PeienTDchufa1_dibaotianxing1.swf","xuzuobanbati.swf",
+  "11003351.swf","11011751.swf")) {
+  Copy-Item "$src\CustomOverrides\$p" "$tmp\CustomOverrides\$p" -Force
+}
 $zipPath = Join-Path $repo "update.zip"
 if (Test-Path $zipPath) { Remove-Item $zipPath -Force }
 Add-Type -AssemblyName System.IO.Compression.FileSystem
