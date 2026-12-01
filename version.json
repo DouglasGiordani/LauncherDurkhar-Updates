@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.26",
-    "notes":  "Simulador de Combos con nuevo diseno, icono de Itachi en el menu y sin el NPC Kakashi.",
+    "version":  "1.4.27",
+    "notes":  "Navidad: ninjas de Navidad en Konoha Sur, más nieve en el suelo y luces navideñas (Modo invierno). Optimiz con ninjas optimizados en el mapa. Botón para ocultar e-mails en el Panel de Cuentas.",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "a16c2ea3270faf8236b1d78d6ece9d0e934d6aa4aa477c76a6c8f41f7f6dde85"
+    "sha256":  "f62eb6dd556d40c8ddfb70fbaaa2fd55db2d2df7ba96efe07cf8c82caf363a01"
 }

@@ -20,8 +20,14 @@ Copy-Item "$src\CustomOverrides\19001001_outdoor.swf" "$tmp\CustomOverrides\1900
 Copy-Item "$repo\publico\NinjaOutdoorEffectInfos.xml" "$tmp\CustomOverrides\NinjaOutdoorEffectInfos.xml" -Force
 # Ciclo dia/tarde/noite pela hora do servidor + sombras dos personagens
 Copy-Item "$src\CustomOverrides\mapplugin.swf" "$tmp\CustomOverrides\mapplugin.swf" -Force
-# Modo inverno (Extras): mesmo mapa com neve no chao e nevando
+# Modo inverno (Extras): mesmo mapa com neve no chao, nevando e luzes de Natal
 Copy-Item "$src\CustomOverrides\mapplugin_winter.swf" "$tmp\CustomOverrides\mapplugin_winter.swf" -Force
+# Modo inverno: ninjas de Natal em Konoha Sur (so carregados com o modo inverno ligado)
+New-Item -ItemType Directory -Force -Path "$tmp\CustomOverrides\natal" | Out-Null
+Copy-Item "$src\CustomOverrides\natal\*" "$tmp\CustomOverrides\natal\" -Force
+# Optimiz: modelos de ninjas no mapa com animacoes otimizadas (so usados com a otimizacao ativada)
+New-Item -ItemType Directory -Force -Path "$tmp\CustomOverrides\Optimiz" | Out-Null
+Copy-Item "$src\CustomOverrides\Optimiz\*" "$tmp\CustomOverrides\Optimiz\" -Force
 # Titulo 999999 com a arte original do jogo (substitui uma versao antiga personalizada)
 Copy-Item "$src\CustomOverrides\999999.swf" "$tmp\CustomOverrides\999999.swf" -Force
 # Plugin de eventos: melhorias + eventos novos do servidor + AUTO no Entrenamiento de Ninjutsu
@@ -30,7 +36,7 @@ Copy-Item "$src\CustomOverrides\OperatingActivityPlugin.swf" "$tmp\CustomOverrid
 Copy-Item "$src\CustomOverrides\800191.swf" "$tmp\CustomOverrides\800191.swf" -Force
 # Titulo 400012 com arte personalizada
 Copy-Item "$src\CustomOverrides\400012.swf" "$tmp\CustomOverrides\400012.swf" -Force
-# Batalha: botao 3x com as cores do launcher, replays e correcao das dicas
+# Batalha: botao de velocidade com a cor original, replays e correcao das dicas
 Copy-Item "$src\CustomOverrides\battleplugin.swf" "$tmp\CustomOverrides\battleplugin.swf" -Force
 # Ilusao Ilimitada: aviso de tentativas esgotadas em espanhol
 Copy-Item "$src\CustomOverrides\InfiniteIdolPlugin.swf" "$tmp\CustomOverrides\InfiniteIdolPlugin.swf" -Force
