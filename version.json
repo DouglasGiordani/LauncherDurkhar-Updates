@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.27",
-    "notes":  "Navidad: ninjas de Navidad en Konoha Sur, más nieve en el suelo y luces navideñas (Modo invierno). Optimiz con ninjas optimizados en el mapa. Botón para ocultar e-mails en el Panel de Cuentas.",
+    "version":  "1.4.28",
+    "notes":  "Botón Abrir gratis en los cofres (abre todos los cofres con tirada gratis, también los limitados). Botones Correr y Efecto en la vista previa de Transformar.",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "f62eb6dd556d40c8ddfb70fbaaa2fd55db2d2df7ba96efe07cf8c82caf363a01"
+    "sha256":  "470ed1a74cb5fd9aa1c8e4dff9e1bf9667df0e75630130015033d547b378971a"
 }
