@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.28",
-    "notes":  "Botón Abrir gratis en los cofres (abre todos los cofres con tirada gratis, también los limitados). Botones Correr y Efecto en la vista previa de Transformar.",
+    "version":  "1.4.29",
+    "notes":  "7 Días de Arena: elige cuántas veces canjear cada premio (solo si tienes los puntos suficientes).",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "470ed1a74cb5fd9aa1c8e4dff9e1bf9667df0e75630130015033d547b378971a"
+    "sha256":  "e4d937db7becf50f32f1aae9135eae2d8c5ba63fbe7a011aca953335f38f16bc"
 }
