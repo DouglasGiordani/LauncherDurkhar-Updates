@@ -11,7 +11,6 @@ Copy-Item "$src\Naruto Online.exe" "$tmp\Naruto Online.exe" -Force
 # o novo se promove sozinho (e pede UAC quando o launcher esta em Program Files).
 Copy-Item "$src\ActualizarLauncher.exe" "$tmp\ActualizarLauncher.new.exe" -Force
 Copy-Item "$src\CustomOverrides\ninjaplugin.swf" "$tmp\CustomOverrides\ninjaplugin.swf" -Force
-Copy-Item "$src\CustomOverrides\battleplugin_opt.swf" "$tmp\CustomOverrides\battleplugin_opt.swf" -Force
 Copy-Item "$src\CustomOverrides\DurkharPanel.swf" "$tmp\CustomOverrides\DurkharPanel.swf" -Force
 Copy-Item "$src\CustomOverrides\secretrollplugin.swf" "$tmp\CustomOverrides\secretrollplugin.swf" -Force
 Copy-Item "$src\CustomOverrides\19001001_outdoor.swf" "$tmp\CustomOverrides\19001001_outdoor.swf" -Force
@@ -25,9 +24,8 @@ Copy-Item "$src\CustomOverrides\mapplugin_winter.swf" "$tmp\CustomOverrides\mapp
 # Modo inverno: ninjas de Natal em Konoha Sur (so carregados com o modo inverno ligado)
 New-Item -ItemType Directory -Force -Path "$tmp\CustomOverrides\natal" | Out-Null
 Copy-Item "$src\CustomOverrides\natal\*" "$tmp\CustomOverrides\natal\" -Force
-# Optimiz: modelos de ninjas no mapa com animacoes otimizadas (so usados com a otimizacao ativada)
-New-Item -ItemType Directory -Force -Path "$tmp\CustomOverrides\Optimiz" | Out-Null
-Copy-Item "$src\CustomOverrides\Optimiz\*" "$tmp\CustomOverrides\Optimiz\" -Force
+# Optimiz: nao leva arquivos. O launcher gera as versoes leves no PC a partir dos originais do jogo
+# (OutdoorOptimizer + SwfSlim) e apaga os arquivos antigos de fora ao abrir.
 # Titulo 999999 com a arte original do jogo (substitui uma versao antiga personalizada)
 Copy-Item "$src\CustomOverrides\999999.swf" "$tmp\CustomOverrides\999999.swf" -Force
 # Plugin de eventos: melhorias + eventos novos do servidor + AUTO no Entrenamiento de Ninjutsu
@@ -42,16 +40,6 @@ Copy-Item "$src\CustomOverrides\battleplugin.swf" "$tmp\CustomOverrides\battlepl
 Copy-Item "$src\CustomOverrides\InfiniteIdolPlugin.swf" "$tmp\CustomOverrides\InfiniteIdolPlugin.swf" -Force
 # Plugins com os nomes internos padronizados (precisam ir juntos com o painel e o ninjaplugin)
 foreach ($p in @("cardpackageplugin.swf","ninjaaidplugin.swf","tabardplugin.swf","equipmentplugin.swf","guildplugin.swf","homeplugin.swf","ActivityPlugin.swf","pluginactivity.swf")) {
-  Copy-Item "$src\CustomOverrides\$p" "$tmp\CustomOverrides\$p" -Force
-}
-# Optimiz ligado: golpes e transformacoes mais leves (so sao usados com a otimizacao ativada)
-foreach ($p in @("Banzhongyanzhizhan_aoyi2.swf","Banzhongyanzhizhan_beidong.swf","Banzhongyanzhizhan_pugong1.swf","Banzhongyanzhizhan_pugong2.swf",
-  "Banzhongyanzhizhan_shanbi.swf","Banzhongyanzhizhan_zhuida1.swf","Banzhongyanzhizhan_zhuida2.swf",
-  "YuzhibobanZhongyanzhizhan_Haohuomieshi.swf","YuzhibobanZhongyanzhizhan_Haohuomieshi_BUFF.swf",
-  "YuzhibobanZhongyanzhizhan_Wanhtongxielunyan.swf","YuzhibobanZhongyanzhizhan_Wanhtongxielunyan_bao.swf",
-  "YuzhibobanZhongyanzhizhan_Wanhtongxielunyan_shouji.swf","YuzhibobanZhongyanzhizhan_yingfenshen_bao.swf",
-  "Zhujianzhongyanhuashujiejianglin_jin.swf","ZLYmaozhenqianben.swf","PeienTDchufa1_dibaotianxing1.swf","xuzuobanbati.swf",
-  "11003351.swf","11011751.swf")) {
   Copy-Item "$src\CustomOverrides\$p" "$tmp\CustomOverrides\$p" -Force
 }
 $zipPath = Join-Path $repo "update.zip"
