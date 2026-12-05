@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.30",
-    "notes":  "Optimiz nuevo: auras y transformaciones más livianas en el mapa y en batalla (sin la aura de los transformados), efectos de batalla más livianos y modo Automático nuevo en las 8 Puertas con límite de gasto en K o M.",
+    "version":  "1.4.31",
+    "notes":  "Panel de Cuentas: una cuenta puede tener varios servidores (por ejemplo 844, 830) y se abre una ventana en cada uno a la vez.",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "dc9ec58c4f54e284dce156b148adedf3daa142cf350169510cfd79ff6e542426"
+    "sha256":  "4b839225426b2b79268efa6973dedbeb4c0163d99cec71c8d621bea9572efee5"
 }
