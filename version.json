@@ -1,0 +1,6 @@
+{
+    "version":  "1.4.34",
+    "notes":  "Las 8 Puertas ya no muestran la barra automática antigua; el launcher borra los archivos antiguos; al abrir, el launcher busca actualizaciones y pregunta si hay una nueva.",
+    "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
+    "sha256":  "b9a6d8d2175d37e2eb12ab023b1cebdf2cca1c88b1fdc79063f77c9b11e00136"
+}
