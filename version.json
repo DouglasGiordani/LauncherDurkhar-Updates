@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.35",
-    "notes":  "Ilusión Ilimitada con Devastar Todo y velocidad x3; el rollo secreto muestra lo que sube; los tooltips muestran cuánto tienes y qué atributos da cada moda; menús más rápidos.",
+    "version":  "1.4.36",
+    "notes":  "Tira a los Globos: Tirar Todas ahora lanza en lote como Lluvia de Flores; canje por cantidad en eventos (ES/PT/EN); Mina (Recoger Todo) en el jardín; nivel/nodos en Asistentes; Primer ataque en bonos de moda.",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "32d53ceee584e9af2d739d3297fbd85ed2f8af973395ad2293033de90e7c871d"
+    "sha256":  "945dee1d5974b27e14180cf5fb7e4ff8f18e175e549cf1a713af5b2fc71bbe92"
 }
