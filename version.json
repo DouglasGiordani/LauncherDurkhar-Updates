@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.36",
-    "notes":  "Tira a los Globos: Tirar Todas ahora lanza en lote como Lluvia de Flores; canje por cantidad en eventos (ES/PT/EN); Mina (Recoger Todo) en el jardín; nivel/nodos en Asistentes; Primer ataque en bonos de moda.",
+    "version":  "1.4.37",
+    "notes":  "Los fragmentos de ninja e invocación muestran cuántos tienes y cuántos necesitas (por ejemplo 5/80) en los tooltips; la ficha del ninja muestra los fragmentos que tienes y los que necesitas; el botón Mina (Recoger Todo) aparece solo en el jardín; corregido el aviso de actualización que se repetía; se mantienen Tirar Todas en lote, canje por cantidad, Mina del jardín y Primer ataque en bonos de moda.",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "945dee1d5974b27e14180cf5fb7e4ff8f18e175e549cf1a713af5b2fc71bbe92"
+    "sha256":  "104aefb4301e2a4b0f9164bb63f2cc77912a9778a5ec392d3dc98688cb4e50fc"
 }
