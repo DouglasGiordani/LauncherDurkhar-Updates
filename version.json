@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.34",
-    "notes":  "Las 8 Puertas ya no muestran la barra automática antigua; el launcher borra los archivos antiguos; al abrir, el launcher busca actualizaciones y pregunta si hay una nueva.",
+    "version":  "1.4.35",
+    "notes":  "Ilusión Ilimitada con Devastar Todo y velocidad x3; el rollo secreto muestra lo que sube; los tooltips muestran cuánto tienes y qué atributos da cada moda; menús más rápidos.",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "b9a6d8d2175d37e2eb12ab023b1cebdf2cca1c88b1fdc79063f77c9b11e00136"
+    "sha256":  "32d53ceee584e9af2d739d3297fbd85ed2f8af973395ad2293033de90e7c871d"
 }
