@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.37",
-    "notes":  "Versión 1.4.37: corregido el bucle de actualización; tooltips de cofres muestran progreso exacto por estrella (0/80, 0/100, 0/200, 5★) incluyendo ninjas del almacén; Tirar Todas en lote como Lluvia de Flores; canje por cantidad multi-idioma (ES/PT/EN).",
-    "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "03a8407005bb5759f115e71e660ee6bcc5b97dcf9248c294df4d1c6201f580bf"
+    "version": "1.4.37",
+    "notes": "Versión 1.4.37: corregido el bucle de actualización; tooltips de cofres muestran progreso exacto por estrella (0/80, 0/100, 0/200, 5★) incluyendo ninjas del almacén; Tirar Todas en lote como Lluvia de Flores; canje por cantidad multi-idioma (ES/PT/EN).",
+    "zipUrl": "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
+    "sha256": "03a8407005bb5759f115e71e660ee6bcc5b97dcf9248c294df4d1c6201f580bf"
 }
