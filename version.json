@@ -1,6 +1,6 @@
 {
-    "version": "1.4.39",
-    "notes": "Mini patch de ajustes (1.4.39): corrección de pantalla negra al volver de Alt+Tab/Excel en Windows 11 (GPU segura sin OOM); tabla de Refino/Amuleto por movimiento alineada sin solapar nombres; conteo exacto de fragmentos (bag + almacén), refinos, conjuros y modas con (ya tienes); tarjetas de Info Asistente mejoradas con nivel arriba, fase (0/11) abajo y carga instantánea en caché; corregido falso aviso de Mina en cofres de Minato.",
+    "version": "1.5.0",
+    "notes": "Versión 1.5.0 (mini patch de ajustes): corrección de pantalla negra al volver de Alt+Tab/Excel en Windows 11 (GPU segura sin OOM); tabla de Refino/Amuleto por movimiento alineada sin solapar nombres; conteo exacto de fragmentos (bag + almacén), refinos, conjuros y modas con (ya tienes); tarjetas de Info Asistente mejoradas con nivel arriba, fase (0/11) abajo y carga instantánea en caché; corregido falso aviso de Mina en cofres de Minato.",
     "zipUrl": "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256": "7dc142cab373221a29164c2b5c3dfc0b8f188b5c2e1671cd4773747b8f1c2506"
+    "sha256": "5c092a30af4b9c45cb926636b9bc84f3c260813fe98706ecaf1e918280c4208f"
 }
