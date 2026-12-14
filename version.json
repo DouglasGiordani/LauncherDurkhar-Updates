@@ -1,6 +1,6 @@
 {
-    "version": "1.4.38",
-    "notes": "Versión 1.4.38: corregida pantalla negra por memoria (OutOfMemory) en Windows 11 + 4 GB de memoria en el launcher; el volumen del juego ahora se guarda al reiniciar; botones de batalla Vida y Posiciones mejorados sin el botón ok; retirada la caja de cantidad en Tienda Clan.",
+    "version": "1.4.39",
+    "notes": "Mini patch de ajustes (1.4.39): corrección de pantalla negra al volver de Alt+Tab/Excel en Windows 11 (GPU segura sin OOM); tabla de Refino/Amuleto por movimiento alineada sin solapar nombres; conteo exacto de fragmentos (bag + almacén), refinos, conjuros y modas con (ya tienes); tarjetas de Info Asistente mejoradas con nivel arriba, fase (0/11) abajo y carga instantánea en caché; corregido falso aviso de Mina en cofres de Minato.",
     "zipUrl": "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256": "8d4be946220002e70469bdec186192486b821e19f4a297bb7d217a98c5440659"
+    "sha256": "279ff350d229aa712a07e14de5b87c0f618c8cecacdb478c5cf0d60cd3b20502"
 }
