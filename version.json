@@ -1,6 +1,6 @@
 {
-    "version": "1.5.0",
-    "notes": "Versión 1.5.0 (mini patch de ajustes): corrección de pantalla negra al volver de Alt+Tab/Excel en Windows 11 (GPU segura sin OOM); tabla de Refino/Amuleto por movimiento alineada sin solapar nombres; conteo exacto de fragmentos (bag + almacén), refinos, conjuros y modas con (ya tienes); tarjetas de Info Asistente mejoradas con nivel arriba, fase (0/11) abajo y carga instantánea en caché; corregido falso aviso de Mina en cofres de Minato.",
-    "zipUrl": "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256": "5c092a30af4b9c45cb926636b9bc84f3c260813fe98706ecaf1e918280c4208f"
+    "version":  "1.5.1",
+    "notes":  "Filtros nuevos: en Moda puedes filtrar por atributo y ordenar por más o menos fragmentos con listas desplegables, y en la lista de cuentas el grupo elegido muestra solo sus cuentas; además el launcher borra al abrir tres archivos antiguos que ya no se usan (arenaplugin, baojuplugin y naruto.exui).",
+    "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
+    "sha256":  "e4f4598dbe0e1f1e10ea28ec35fffabacaa3471b0995f309910fe53afb743cb9"
 }

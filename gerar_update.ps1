@@ -1,7 +1,8 @@
 param(
   [Parameter(Mandatory=$true)][string]$Version,
   [string]$Notes = "Actualización del Launcher Durkhar.",
-  [string]$Password = ""
+  [string]$Password = "",
+  [switch]$IncluirAurasFundos
 )
 $ErrorActionPreference = "Stop"
 $repo = $PSScriptRoot
@@ -9,6 +10,12 @@ $src = "C:\Users\sites2\Documents\Nova pasta\Launcher Durkhar"
 $pakTool = "C:\Users\sites2\Documents\Nova pasta\DurkharPakTool\DurkharPakTool.ps1"
 if (-not (Test-Path $pakTool)) {
   throw "DurkharPakTool.ps1 nao encontrado em: $pakTool"
+}
+
+# O exe precisa dizer a mesma versao do pacote; senao o launcher pede para atualizar em todo inicio.
+$exeVer = (Get-Item "$src\Naruto Online.exe").VersionInfo.FileVersion
+if ($exeVer -ne "$Version.0") {
+  throw "O 'Naruto Online.exe' esta na versao $exeVer, mas o pacote e $Version. Ajuste o AssemblyFileVersion do exe para $Version.0, recompile e tente de novo."
 }
 
 $tmp = Join-Path $env:TEMP ("durkhar_pkg_" + [Guid]::NewGuid().ToString("N"))
@@ -82,6 +89,18 @@ if ($LASTEXITCODE -ne 0 -or -not (Test-Path $outPak)) {
   throw "Falha ao gerar durkhar.pak criptografado."
 }
 Remove-Item -Recurse -Force $stageOv
+
+# Opcoes de batalha (Extras): modelos sem aura e fundos aleatorios. Pesam ~35 MB, por isso so entram com -IncluirAurasFundos.
+if ($IncluirAurasFundos) {
+  foreach ($sub in @("auras", "fundos")) {
+    $from = Join-Path $src "CustomOverrides\Exclusivo\$sub"
+    if (Test-Path $from) {
+      $to = Join-Path $tmp "CustomOverrides\Exclusivo\$sub"
+      New-Item -ItemType Directory -Force -Path $to | Out-Null
+      Copy-Item "$from\*" $to -Force
+    }
+  }
+}
 
 $zipPath = Join-Path $repo "update.zip"
 if (Test-Path $zipPath) { Remove-Item $zipPath -Force }
