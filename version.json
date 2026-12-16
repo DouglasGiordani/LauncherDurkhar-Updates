@@ -1,6 +1,6 @@
 {
-    "version":  "1.5.2",
-    "notes":  "Ahora los cofres y descripciones de Moda muestran (ya tienes) en todas las modas que ya posees; nuevo indicador de POWER visible directo en la HUD de batalla para cada jugador y botones Posiciones/Vida mejor alineados.",
+    "version":  "1.5.3",
+    "notes":  "Canje masivo mejorado en todos los eventos: las casillas ahora empiezan en 0 para evitar canjes accidentales, calculan automáticamente el máximo por puntos y límite disponible y ajustan la cantidad al pulsar Canjear sin repetir errores.",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "84c170a172e94d2dd9ee0eba217721387c57eb9e5389f47471cccf42fdac3e2c"
+    "sha256":  "9debbf404b3ce56609c2d8c860892aefd242836127c46f02b7687f85391ddd7a"
 }
