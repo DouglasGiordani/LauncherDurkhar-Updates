@@ -1,6 +1,6 @@
 {
-    "version":  "1.5.1",
-    "notes":  "Filtros nuevos: en Moda puedes filtrar por atributo y ordenar por más o menos fragmentos con listas desplegables, y en la lista de cuentas el grupo elegido muestra solo sus cuentas; además el launcher borra al abrir tres archivos antiguos que ya no se usan (arenaplugin, baojuplugin y naruto.exui).",
+    "version":  "1.5.2",
+    "notes":  "Ahora los cofres y descripciones de Moda muestran (ya tienes) en todas las modas que ya posees; nuevo indicador de POWER visible directo en la HUD de batalla para cada jugador y botones Posiciones/Vida mejor alineados.",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "e4f4598dbe0e1f1e10ea28ec35fffabacaa3471b0995f309910fe53afb743cb9"
+    "sha256":  "84c170a172e94d2dd9ee0eba217721387c57eb9e5389f47471cccf42fdac3e2c"
 }
