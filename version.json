@@ -1,6 +1,6 @@
 {
-    "version":  "1.5.3",
-    "notes":  "Canje masivo mejorado en todos los eventos: las casillas ahora empiezan en 0 para evitar canjes accidentales, calculan automáticamente el máximo por puntos y límite disponible y ajustan la cantidad al pulsar Canjear sin repetir errores.",
+    "version":  "1.5.4",
+    "notes":  "Nuevo botón Auto Perfect en Entrenamiento de Útiles Ninja (completa todos los intentos del día siempre en Perfect); detección automática de idioma y traducciones completas al portugués (BR) e inglés para eventos, canjes, batalla, modas y paneles.",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "9debbf404b3ce56609c2d8c860892aefd242836127c46f02b7687f85391ddd7a"
+    "sha256":  "260b9e5cea6223202c40c11acd5d03c472520808cd9eceb305128f5aec532fab"
 }
