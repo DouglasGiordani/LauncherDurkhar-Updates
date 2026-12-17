@@ -37,6 +37,8 @@ if (Test-Path "$src\CustomOverrides\durkhar.pak") {
 }
 # A DLL de extras (dia/noite, CEF, replays) acompanha o exe novo
 Copy-Item "$src\DurkharDayNightExt.dll" "$tmp\DurkharDayNightExt.dll" -Force
+# Versao instalada (o launcher compara com a do GitHub)
+[IO.File]::WriteAllText("$tmp\launcher_version.txt", $Version, (New-Object System.Text.UTF8Encoding($false)))
 # Coleta apenas os arquivos PUBLICOS da atualizacao para empacotar no durkhar.pak criptografado:
 Copy-Item "$src\CustomOverrides\ninjaplugin.swf" "$stageOv\ninjaplugin.swf" -Force -ErrorAction SilentlyContinue
 Copy-Item "$src\CustomOverrides\DurkharPanel.swf" "$stageOv\DurkharPanel.swf" -Force -ErrorAction SilentlyContinue

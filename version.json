@@ -1,6 +1,6 @@
 {
-    "version":  "1.5.4",
-    "notes":  "Nuevo botón Auto Perfect en Entrenamiento de Útiles Ninja (completa todos los intentos del día siempre en Perfect); detección automática de idioma y traducciones completas al portugués (BR) e inglés para eventos, canjes, batalla, modas y paneles.",
+    "version":  "1.5.5",
+    "notes":  "Nuevas opciones en Extras: sin auras en batalla, fondo de batalla aleatorio y esotéricas con más brillo (el paquete de esotéricas se descarga una sola vez al activarlas). El menú Ver Info ahora aparece siempre debajo del retrato. Los fragmentos de ninjas muestran cuántos tienes y cuántos te faltan para reclutar o subir de estrella. Corregido el texto repetido en los cofres y los botones de batalla vuelven a verse en español.",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "260b9e5cea6223202c40c11acd5d03c472520808cd9eceb305128f5aec532fab"
+    "sha256":  "f561302f8bb7880a5da04af3d3af9f230a15137c917cadcbf98117a2a3f51b08"
 }
