@@ -1,6 +1,6 @@
 {
-    "sha256":  "4b02835b6ce2464ecac956cdc2dd060856df61150da3c6fd1a802827ea6dd366",
-    "version":  "1.5.6",
+    "version":  "1.5.7",
+    "notes":  "Parche 1.5.7: El canje en cantidad ahora espera la confirmación del servidor y cuenta solo los canjes reales. Nuevo botón Recomendados en Avance de habilidad con el orden de avances de 16 ninjas. Canje de la Arena más seguro. Panel de Despertar y Entrenamiento mejorado renovado.",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "notes":  "Parche 1.5.6: Nueva opción en Extras \u0027Grabar replays automáticamente\u0027 (activar/desactivar al instante sin recargar). Combates más fluidos sin micro-travadas. Corregido el conteo de fragmentos de moda en los cofres."
+    "sha256":  "f54ca5bff40506981faa681e22bf0294f589430dcdf450e1181e52319c78e7db"
 }
