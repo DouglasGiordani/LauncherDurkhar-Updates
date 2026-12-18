@@ -1,6 +1,6 @@
 {
-    "version":  "1.5.5",
-    "notes":  "Nuevas opciones en Extras: sin auras en batalla, fondo de batalla aleatorio y esotéricas con más brillo (el paquete de esotéricas se descarga una sola vez al activarlas). El menú Ver Info ahora aparece siempre debajo del retrato. Los fragmentos de ninjas muestran cuántos tienes y cuántos te faltan para reclutar o subir de estrella. Corregido el texto repetido en los cofres y los botones de batalla vuelven a verse en español.",
+    "sha256":  "cb217e6208abf8709399d98c146892dc38515a4110bab1240b9ac2e87f3cb8bc",
+    "version":  "1.5.5.1",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "f561302f8bb7880a5da04af3d3af9f230a15137c917cadcbf98117a2a3f51b08"
+    "notes":  "Parche 1.5.5.1: Nueva opción en Extras \u0027Grabar replays automáticamente\u0027 (activar/desactivar al instante sin recargar). Combates más fluidos sin micro-travadas. Corregido el conteo de fragmentos de moda en los cofres."
 }
