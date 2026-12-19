@@ -1,6 +1,6 @@
 {
-    "version":  "1.5.7",
-    "notes":  "Parche 1.5.7: El canje en cantidad ahora espera la confirmación del servidor y cuenta solo los canjes reales. Nuevo botón Recomendados en Avance de habilidad con el orden de avances de 16 ninjas. Canje de la Arena más seguro. Panel de Despertar y Entrenamiento mejorado renovado.",
+    "version":  "1.5.8",
+    "notes":  "Parche 1.5.8: Nueva pantalla de carga al abrir las cuentas, con progreso y recuadro para el captcha. El Panel de cuentas ya no muestra la columna de stamina. Vuelve el botón Compacto para pantallas pequeñas. Botón AUTO en el Puzzle de ninja para completar cada puzzle automáticamente. Animación más liviana del Madara en el mapa.",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "f54ca5bff40506981faa681e22bf0294f589430dcdf450e1181e52319c78e7db"
+    "sha256":  "c648f498ac4321f3cc421f045956ab1dffe85250594e6f02ecd78b6a9ce52cf8"
 }

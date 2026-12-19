@@ -104,6 +104,16 @@ if ($IncluirAurasFundos) {
   }
 }
 
+# Arquivos pequenos de Exclusivo que sempre acompanham o pacote: animacao leve do Madara no mapa e o stub da opcao de saltar esotericas.
+foreach ($sub in @("mapa_ligero", "esot_skip")) {
+  $from = Join-Path $src "CustomOverrides\Exclusivo\$sub"
+  if (Test-Path $from) {
+    $to = Join-Path $tmp "CustomOverrides\Exclusivo\$sub"
+    New-Item -ItemType Directory -Force -Path $to | Out-Null
+    Copy-Item "$from\*" $to -Force
+  }
+}
+
 $zipPath = Join-Path $repo "update.zip"
 if (Test-Path $zipPath) { Remove-Item $zipPath -Force }
 Add-Type -AssemblyName System.IO.Compression.FileSystem
