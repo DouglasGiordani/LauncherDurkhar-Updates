@@ -1,6 +1,6 @@
 {
-    "version":  "1.5.8",
-    "notes":  "Parche 1.5.8: Nueva pantalla de carga al abrir las cuentas, con progreso y recuadro para el captcha. El Panel de cuentas ya no muestra la columna de stamina. Vuelve el botón Compacto para pantallas pequeñas. Botón AUTO en el Puzzle de ninja para completar cada puzzle automáticamente. Animación más liviana del Madara en el mapa.",
+    "version":  "1.5.9",
+    "notes":  "Parche 1.5.9: Corregido el error 'No se pudo cargar DurkharAutoReplay' que aparecía al abrir el menú Extras en algunos equipos.",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "c648f498ac4321f3cc421f045956ab1dffe85250594e6f02ecd78b6a9ce52cf8"
+    "sha256":  "d17ad87ba62b77e1117073fe0c6a12c1103039a7bf89b56bbff068e3ecbd0e19"
 }

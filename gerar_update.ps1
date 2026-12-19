@@ -37,6 +37,8 @@ if (Test-Path "$src\CustomOverrides\durkhar.pak") {
 }
 # A DLL de extras (dia/noite, CEF, replays) acompanha o exe novo
 Copy-Item "$src\DurkharDayNightExt.dll" "$tmp\DurkharDayNightExt.dll" -Force
+# A DLL de extras usa a de gravacao automatica de replays: tem que ir junto, senao o menu Extras da erro
+if (Test-Path "$src\DurkharAutoReplay.dll") { Copy-Item "$src\DurkharAutoReplay.dll" "$tmp\DurkharAutoReplay.dll" -Force } else { throw "DurkharAutoReplay.dll nao encontrado em $src" }
 # Versao instalada (o launcher compara com a do GitHub)
 [IO.File]::WriteAllText("$tmp\launcher_version.txt", $Version, (New-Object System.Text.UTF8Encoding($false)))
 # Coleta apenas os arquivos PUBLICOS da atualizacao para empacotar no durkhar.pak criptografado:
