@@ -1,6 +1,6 @@
 {
-    "version":  "1.6.0",
-    "notes":  "Versión 1.6.0: Nuevo diseño renovado del Panel de Cuentas (barra lateral animada, selección +5/+10/+15/+20 aditiva y selector cuando una cuenta tiene 2+ servidores); recarga individual en Vista Múltiple; paneles laterales de combate con atributos reales, valor final en vivo con bufs/desbufs, comparativa 1º-4º y pestañas en 2v2/3v3; mejoras en canje de eventos, reciclaje múltiple, Auto Purificar por stat, Saludar todos en Casa y tooltips de fragmentos de modas/ninjas/Myoboku.",
+    "version":  "1.6.1",
+    "notes":  "Parche 1.6.1: Corregido el bug en Entrenamiento de Útiles Ninja (Auto Perfect) que podía mostrar 4294967295 intentos al terminar; ahora valida los intentos restantes antes de cada lanzamiento y respeta la pausa entre tiros.",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "b2ad8e011c79b2043c017dc0ef6befb410118a53b826281e277eb311bec84b13"
+    "sha256":  "f936aa639ace99d83630ca0d8abf03cc8d0537234cbfeb01676e4d2bc00862df"
 }
