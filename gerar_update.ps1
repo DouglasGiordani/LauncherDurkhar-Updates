@@ -39,6 +39,8 @@ if (Test-Path "$src\CustomOverrides\durkhar.pak") {
 Copy-Item "$src\DurkharDayNightExt.dll" "$tmp\DurkharDayNightExt.dll" -Force
 # A DLL de extras usa a de gravacao automatica de replays: tem que ir junto, senao o menu Extras da erro
 if (Test-Path "$src\DurkharAutoReplay.dll") { Copy-Item "$src\DurkharAutoReplay.dll" "$tmp\DurkharAutoReplay.dll" -Force } else { throw "DurkharAutoReplay.dll nao encontrado em $src" }
+# O novo painel de contas (tela cheia) vive nesta DLL: o exe novo a carrega ao abrir o painel; sem ela o painel nao abre
+if (Test-Path "$src\DurkharHub.dll") { Copy-Item "$src\DurkharHub.dll" "$tmp\DurkharHub.dll" -Force } else { throw "DurkharHub.dll nao encontrado em $src" }
 # Versao instalada (o launcher compara com a do GitHub)
 [IO.File]::WriteAllText("$tmp\launcher_version.txt", $Version, (New-Object System.Text.UTF8Encoding($false)))
 # Coleta apenas os arquivos PUBLICOS da atualizacao para empacotar no durkhar.pak criptografado:
