@@ -1,6 +1,6 @@
 {
-    "version":  "1.6.4",
-    "notes":  "Versión 1.6.4: Corregido el evento Mercado negro misterioso (ID 830115) y futuros eventos semanales, agregado botón Auto Sellos en Entrenamiento de Ninjutsu, botones Agarrar tareas (desde cualquier lugar) y Eliminar todas en Incentivo de Tarea, y canje automático con MAX en Festival de Compra.",
+    "version":  "1.6.5",
+    "notes":  "Parche 1.6.5: Agregado botón Achicar ventana / Pantalla completa en el panel lateral del Panel de Cuentas y ajuste automático al área visible del monitor (DPI/pantallas pequeñas) para que los botones Abrir y Vista múltiple nunca queden cortados.",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "3fbf66fbd2c55255f1b14c24574951db194c00d75eb4e69ac633f3489d0f353f"
+    "sha256":  "c0920a13b8500a4ca57fa60e1e594006f4c2b1d4509e57c7db00c0686b361eb9"
 }
