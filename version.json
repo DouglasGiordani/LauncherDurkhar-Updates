@@ -1,6 +1,6 @@
 {
-    "version":  "1.6.2",
-    "notes":  "Versión 1.6.2: nuevo Panel de cuentas a pantalla completa con fondo animado, pestañas de grupos y tres tamaños de lista, ventanas de añadir/editar cuenta, servidor y grupo con el nuevo estilo, Importar .txt con guía paso a paso, botones del canal de YouTube y donación, menús del juego rediseñados, macros con repetición sin parar hasta cancelar, canje en cantidad con botón MAX en la Tienda de la Fortuna, Arena, Útiles Ninja, Cumpleaños de ninja, Festival de Primavera, Feria de Cohetes y Evento Mensual, repetir la Instancia de Equipo hasta 10 veces en automático, Purificar con meta de % por propiedad, batalla en AUTO que empieza en x2, las estadísticas de batalla ahora también aparecen en ventanas más pequeñas.",
+    "version":  "1.6.3",
+    "notes":  "Parche 1.6.3: Corregido el canje en cantidad con MAX en Naruto y el Ramen y Cumpleaños de ninja (ya no se queda cargando), agregada la animación de recompensa en cada canje sin el círculo de carga, y eliminados los cuadros duplicados antiguos de Canjear y Purificar.",
     "zipUrl":  "https://raw.githubusercontent.com/DouglasGiordani/LauncherDurkhar-Updates/main/update.zip",
-    "sha256":  "58ef5307bfd550ee15bd22c7ca839d81347972e7d6b14ff2270caecebc85ad12"
+    "sha256":  "678316dc4c12e15c66b978b3e99c81f98127866eb9caeaf735d00131a5d09f26"
 }
